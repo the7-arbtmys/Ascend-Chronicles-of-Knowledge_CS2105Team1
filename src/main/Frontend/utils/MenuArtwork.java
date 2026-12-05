@@ -1,4 +1,3 @@
-
 package Frontend.utils;
 
 import javax.imageio.ImageIO;
